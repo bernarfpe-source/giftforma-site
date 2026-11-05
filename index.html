@@ -408,6 +408,21 @@ footer li a:hover{color:#7FE3E6}
 .tam-envio{align-self:center;font-weight:700;color:var(--cyan)}
 
 @media (min-width:1001px){#produtos .grid-products{grid-template-columns:repeat(3,1fr)}}
+
+/* ===== trenó do Papai Noel passando pela página ===== */
+.voo-natal{position:fixed;top:96px;left:0;z-index:80;display:block;text-decoration:none;transform:translateX(-110%);opacity:0;pointer-events:none}
+.voo-natal.voando{animation:cruzaN 26s linear forwards;pointer-events:auto}
+.voo-natal:hover,.voo-natal:focus-visible{animation-play-state:paused}
+.voo-natal .in{display:flex;align-items:center;animation:bobN 2.6s ease-in-out infinite}
+.voo-natal img{display:block;width:clamp(120px,15vw,210px);height:auto;filter:drop-shadow(0 8px 6px rgba(0,0,0,.3))}
+.voo-natal .faixa-voo{display:flex;flex-direction:column;gap:2px;background:linear-gradient(#c8222b,#a3141d);color:#fff;padding:9px 18px 9px 34px;clip-path:polygon(0 0,100% 0,100% 100%,0 100%,16px 50%);box-shadow:inset 0 0 0 2px #E2B13C;border-radius:3px;font-family:system-ui,"Segoe UI",sans-serif;white-space:nowrap}
+.voo-natal .faixa-voo b{font-weight:800;font-size:15px;line-height:1.2}
+.voo-natal .faixa-voo small{font-weight:600;font-size:12px;line-height:1.3;color:#FDE9B6}
+.voo-natal .corda{width:24px;height:2px;background:#E2B13C;flex:none}
+@keyframes cruzaN{0%{transform:translateX(-105%);opacity:1}100%{transform:translateX(calc(100vw + 5%));opacity:1}}
+@keyframes bobN{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
+@media (max-width:700px){.voo-natal{top:84px}.voo-natal .faixa-voo{padding:6px 12px 6px 24px}.voo-natal .faixa-voo b{font-size:12px}.voo-natal .faixa-voo small{font-size:10.5px}.voo-natal .corda{width:14px}}
+@media (prefers-reduced-motion:reduce){.voo-natal{display:none}}
 </style>
 </head>
 <body>
@@ -901,6 +916,7 @@ footer li a:hover{color:#7FE3E6}
         <img class="l-light" src="assets/logo.png" alt="GiftForma, brindes criativos em 3D" width="1200" height="353" loading="lazy">
       </a>
       <p>Brindes corporativos exclusivos em impressão 3D. Criatividade que vira presente.</p>
+      <p class="to-presentes" style="margin-top:12px;font-size:.92rem">Procurando um presente para uma pessoa, e não para uma empresa? <a href="https://presentes.giftforma.com.br" style="color:inherit;font-weight:700;text-decoration:underline">Conheça os Presentes em 3D &rarr;</a></p>
     </div>
     <div>
       <h4>Navegação</h4>
@@ -1021,5 +1037,7 @@ footer li a:hover{color:#7FE3E6}
   });
 })();
 </script>
+<a class="voo-natal" id="vooNatal" href="https://presentes.giftforma.com.br" aria-label="Presentes de Natal em 3D: clique para ver"><span class="in"><span class="faixa-voo"><b>Presentes de Natal em 3D</b><small>Papai Noel está entregando. Clique e veja</small></span><span class="corda"></span><img src="assets/papai-noel-treno.webp" alt=""></span></a>
+<script>(function(){var v=document.getElementById("vooNatal");if(!v)return;function voar(){v.classList.remove("voando");void v.offsetWidth;v.classList.add("voando");}v.addEventListener("animationend",function(e){if(e.animationName==="cruzaN")v.classList.remove("voando");});setTimeout(voar,2000);setInterval(voar,30000);})();</script>
 </body>
 </html>
