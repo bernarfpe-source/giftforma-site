@@ -409,6 +409,17 @@ footer li a:hover{color:#7FE3E6}
 
 @media (min-width:1001px){#produtos .grid-products{grid-template-columns:repeat(3,1fr)}}
 
+/* Brindes: cartao em destaque (Xavantinho). No computador ocupa 2 colunas x 2 linhas; no tablet e no celular vira cartao comum. */
+.prod-destaque .btn{justify-self:start;margin-top:4px}
+@media (max-width:520px){.prod-destaque .btn{justify-self:stretch}}
+@media (min-width:1001px){
+  #produtos .prod-destaque{grid-column:span 2;grid-row:span 2;grid-template-rows:minmax(420px,1fr);align-content:stretch}
+  #produtos .prod-destaque .pic{aspect-ratio:auto;position:relative}
+  #produtos .prod-destaque .pic img{position:absolute;inset:0}
+  #produtos .prod-destaque h3{font-size:1.5rem}
+  #produtos .prod-destaque p{font-size:1rem;max-width:60ch}
+}
+
 </style>
 </head>
 <body>
@@ -579,14 +590,14 @@ footer li a:hover{color:#7FE3E6}
       <p class="lead">Partimos de objetos que as pessoas realmente usam no dia a dia e aplicamos a forma, a cor e o logo da sua empresa.</p>
     </div>
     <div class="grid-products">
+      <article class="prod prod-destaque" id="xavantinho"><div class="pic pic-video"><img src="assets/mascote/xavantinho-capa.jpg" alt="Boneco do Xavantinho, mascote da Xavante: cocar azul e branco, camisa branca e sinal de joinha, sobre base preta" loading="lazy" width="1000" height="800"></div><span class="tag">Mascotes e personagens</span><h3>Xavantinho, o mascote da Xavante</h3><p>Boneco colecionável de 20 cm, impresso em 3D. Também transformamos o mascote da sua empresa, do desenho ao boneco na mesa do cliente.</p><a class="btn btn-primary" href="#orcamento" data-tipo="Mascote ou personagem">Quero um mascote assim</a></article>
       <article class="prod"><div class="pic"><img src="assets/organizador.jpg" alt="Organizador de mesa impresso em 3D em formato de prédio azul-marinho, com canetas, bloco de notas e cartões" loading="lazy" width="1200" height="1200"></div><div class="ico"><svg aria-hidden="true"><use href="#i-pen"/></svg></div><h3>Porta-canetas e organizadores</h3><p>Em formato do seu produto, do seu caminhão ou do seu prédio. Compartimentos para canetas, blocos e cartões.</p></article>
       <article class="prod"><div class="pic"><img src="assets/chaveiros.jpg" alt="Chaveiros laranja impressos em 3D com logo em relevo branco, com argolas de metal" loading="lazy" width="1200" height="1200"></div><div class="ico"><svg aria-hidden="true"><use href="#i-key"/></svg></div><h3>Chaveiros com logo</h3><p>Logo em relevo, duas cores ou mais. O brinde de maior volume e menor custo por peça.</p></article>
       <article class="prod"><div class="pic"><img src="assets/trofeu.jpg" alt="Troféu geométrico dourado impresso em 3D sobre base preta com logo e placa de identificação" loading="lazy" width="1200" height="1200"></div><div class="ico"><svg aria-hidden="true"><use href="#i-trophy"/></svg></div><h3>Troféus e placas</h3><p>Reconhecimento de equipe, premiação de parceiros e marcos da empresa com desenho exclusivo.</p></article>
       <article class="prod"><div class="pic"><img src="assets/suporte-celular.jpg" alt="Suporte de celular branco impresso em 3D com logo em relevo, segurando um celular na mesa de trabalho" loading="lazy" width="1200" height="1200"></div><div class="ico"><svg aria-hidden="true"><use href="#i-phone"/></svg></div><h3>Suportes de celular e notebook</h3><p>Brinde de home office com a placa da empresa em relevo no verso: logo, cores e telefone da sua marca.</p></article>
-      <article class="prod"><div class="pic pic-video"><img src="assets/mascote/xavantinho-capa.jpg" alt="Boneco do Xavantinho, mascote da Xavante: cocar azul e branco, camisa branca e sinal de joinha, sobre base preta" loading="lazy" width="1000" height="800" style="display:block;width:100%;height:100%;object-fit:contain"></div><div class="ico"><svg aria-hidden="true"><use href="#i-mascot"/></svg></div><h3>Mascotes e personagens</h3><p>Transformamos o mascote 2D da sua marca em um boneco físico colecionável.</p></article>
       <article class="prod"><div class="pic"><img src="assets/brindes/luminaria-cartao.jpg" alt="Luminária de mesa grafite com a logo e o texto SUA MARCA vazados, acesos com luz de LED" loading="lazy" width="1000" height="800"></div><div class="ico"><svg aria-hidden="true"><use href="#i-lamp"/></svg></div><h3>Luminárias e peças decorativas</h3><p>Logo vazado ou em relevo com iluminação LED. Presente de fim de ano para clientes especiais.</p></article>
     </div>
-    <p class="prod-note">Imagens das categorias são ilustrativas. As fotos de peças produzidas estão no portfólio.</p>
+    <p class="prod-note">As imagens desta seção são ilustrativas. As fotos de peças produzidas estão no portfólio.</p>
   </div>
 </section>
 
@@ -902,7 +913,6 @@ footer li a:hover{color:#7FE3E6}
         <img class="l-light" src="assets/logo.png" alt="GiftForma, brindes criativos em 3D" width="1200" height="353" loading="lazy">
       </a>
       <p>Brindes corporativos exclusivos em impressão 3D. Criatividade que vira presente.</p>
-      <p class="to-presentes" style="margin-top:12px;font-size:.92rem">Procurando um presente para uma pessoa, e não para uma empresa? <a href="https://presentes.giftforma.com.br" style="color:inherit;font-weight:700;text-decoration:underline">Conheça os Presentes em 3D &rarr;</a></p>
     </div>
     <div>
       <h4>Navegação</h4>
